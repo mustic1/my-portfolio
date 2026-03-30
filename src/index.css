@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #000;
+  cursor: default;
+}
+
+/* Custom selection color to match your orange theme */
+::selection {
+  background: rgba(249, 115, 22, 0.3);
+  color: #fff;
+}
